@@ -3263,6 +3263,19 @@
     "status": "LIVE"
   },
   {
+    "train_no": "12381",
+    "train_name": "Poorva Express",
+    "youtube_url": "https://youtube.com/shorts/r-58QPAZII8",
+    "facebook_url": "https://www.facebook.com/reel/1776005966841340",
+    "instagram_url": "https://www.instagram.com/reel/18107910002021701/",
+    "youtube_id": "r-58QPAZII8",
+    "facebook_id": "1776005966841340",
+    "instagram_id": "18107910002021701",
+    "published_at": "2026-12-01 05:31:46",
+    "is_live_all_3": true,
+    "status": "LIVE"
+  },
+  {
     "train_no": "12380",
     "train_name": "Sealdah Jallianwala Bagh Express",
     "youtube_url": "https://youtube.com/shorts/x-s_FqZcab8",
