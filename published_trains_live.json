@@ -3211,6 +3211,19 @@
     "status": "LIVE"
   },
   {
+    "train_no": "12417",
+    "train_name": "Prayagraj Express",
+    "youtube_url": "https://youtube.com/shorts/2_D9Z76a41w",
+    "facebook_url": "https://www.facebook.com/reel/3091659994517187",
+    "instagram_url": "https://www.instagram.com/reel/17990195999891888/",
+    "youtube_id": "2_D9Z76a41w",
+    "facebook_id": "3091659994517187",
+    "instagram_id": "17990195999891888",
+    "published_at": "2026-12-06 12:31:43",
+    "is_live_all_3": true,
+    "status": "LIVE"
+  },
+  {
     "train_no": "12416",
     "train_name": "Indore Intercity Sf Express",
     "youtube_url": "https://youtube.com/shorts/FZLqQ--yKWo",
