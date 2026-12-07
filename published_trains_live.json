@@ -3211,6 +3211,19 @@
     "status": "LIVE"
   },
   {
+    "train_no": "12419",
+    "train_name": "Gomti Express",
+    "youtube_url": "https://youtube.com/shorts/BXjtlCgiCy0",
+    "facebook_url": "https://www.facebook.com/reel/2162362897981178",
+    "instagram_url": "https://www.instagram.com/reel/18158867707545420/",
+    "youtube_id": "BXjtlCgiCy0",
+    "facebook_id": "2162362897981178",
+    "instagram_id": "18158867707545420",
+    "published_at": "2026-12-07 02:31:37",
+    "is_live_all_3": true,
+    "status": "LIVE"
+  },
+  {
     "train_no": "12418",
     "train_name": "Prayagraj Express",
     "youtube_url": "https://youtube.com/shorts/BYIqC_FRoJA",
