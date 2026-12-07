@@ -3211,6 +3211,19 @@
     "status": "LIVE"
   },
   {
+    "train_no": "12420",
+    "train_name": "Gomti Express",
+    "youtube_url": "https://youtube.com/shorts/kG2Uww30tZ8",
+    "facebook_url": "https://www.facebook.com/reel/3103825523291066",
+    "instagram_url": "https://www.instagram.com/reel/18123973484006626/",
+    "youtube_id": "kG2Uww30tZ8",
+    "facebook_id": "3103825523291066",
+    "instagram_id": "18123973484006626",
+    "published_at": "2026-12-07 05:31:42",
+    "is_live_all_3": true,
+    "status": "LIVE"
+  },
+  {
     "train_no": "12419",
     "train_name": "Gomti Express",
     "youtube_url": "https://youtube.com/shorts/BXjtlCgiCy0",
