@@ -2925,6 +2925,19 @@
     "status": "LIVE"
   },
   {
+    "train_no": "12505",
+    "train_name": "North East Express",
+    "youtube_url": "https://youtube.com/shorts/cSn6-8fhWCw",
+    "facebook_url": "https://www.facebook.com/reel/2736590660112220",
+    "instagram_url": "https://www.instagram.com/reel/17956389390051294/",
+    "youtube_id": "cSn6-8fhWCw",
+    "facebook_id": "2736590660112220",
+    "instagram_id": "17956389390051294",
+    "published_at": "2026-12-16 10:31:58",
+    "is_live_all_3": true,
+    "status": "LIVE"
+  },
+  {
     "train_no": "12504",
     "train_name": "Agartala - Smvt Bengaluru Humsafar Express",
     "youtube_url": "https://youtube.com/shorts/jFDgOX-uxg8",
