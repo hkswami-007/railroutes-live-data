@@ -2925,6 +2925,19 @@
     "status": "LIVE"
   },
   {
+    "train_no": "12506",
+    "train_name": "North East Express",
+    "youtube_url": "https://youtube.com/shorts/ihI1VQWQI5E",
+    "facebook_url": "https://www.facebook.com/reel/1465856138954839",
+    "instagram_url": "https://www.instagram.com/reel/17961519273271198/",
+    "youtube_id": "ihI1VQWQI5E",
+    "facebook_id": "1465856138954839",
+    "instagram_id": "17961519273271198",
+    "published_at": "2026-12-16 12:31:47",
+    "is_live_all_3": true,
+    "status": "LIVE"
+  },
+  {
     "train_no": "12505",
     "train_name": "North East Express",
     "youtube_url": "https://youtube.com/shorts/cSn6-8fhWCw",
